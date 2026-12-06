@@ -44,7 +44,7 @@ Applications lists every job the user might apply for, with its fit score, where
 
 ![Applications](media/applications.jpg)
 
-Templates holds the user's CVs, base cover letters and outreach templates, with the defaults Panopticon reaches for first.
+Templates holds the user's CVs, base cover letters and outreach templates, with the defaults Panopticon reaches for first. For each role, it picks the best-matching CV and drafts a cover letter from the base letter.
 
 ![Templates](media/templates.jpg)
 
