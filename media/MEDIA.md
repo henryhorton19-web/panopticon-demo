@@ -9,6 +9,7 @@ The three extension screens show Panopticon's real extension filling forms for a
 | demo.mp4, demo-poster.jpg, demo-preview.gif | The 90-second product demo, recorded by Henry on the real system, its opening frame, and a silent 30-second preview |
 | hero.png | The morning email over the companies table |
 | opportunities.jpg | The companies table, sorted by how well each company's best job fits |
+| act-bulk.jpg | Acting on four companies at once: apply, approach or both, per company |
 | applications.jpg | Applications, with the fit, the form's status, the cover letter and the CV |
 | extension-fill.jpg | The extension after filling a form: the CV it picked and why, the cover letter it attached, and what's left for the user |
 | extension-letter.jpg | The cover letter written for that company, open in the extension |

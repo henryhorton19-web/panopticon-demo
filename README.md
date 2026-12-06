@@ -40,6 +40,10 @@ Companies come first, sorted by how well each one's best job fits. Each row show
 
 ![Companies](media/opportunities.jpg)
 
+Actions work in bulk. Select up to 25 companies, and Panopticon fills the application forms for some and queues outreach for the rest, in one go.
+
+![Acting on several companies at once](media/act-bulk.jpg)
+
 Applications lists every job the user might apply for, with its fit score, where the form stands, and the cover letter and CV chosen for it. From here the user can open one form or send a batch to the extension.
 
 ![Applications](media/applications.jpg)
