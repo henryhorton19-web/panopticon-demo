@@ -106,10 +106,6 @@ Every application system lays out its forms differently, and many embed them ins
 
 The extension can't press Submit. Emails and LinkedIn messages wait in a review queue, and the LinkedIn service checks each approval again before it acts. A separate test copy of the system has its own database and sends nothing, and a change reaches production only after its automated check passes and I approve the merge.
 
-### How I built it
-
-I built Panopticon by directing up to four Claude Code agents at once. Each task started as a written brief from me: the goal, the open questions with my suggested answers, and an automated check that defines done. The agents worked on separate copies of the code and separate parts of the system. Each one finished with a report and evidence, such as test output, screenshots or a replay on real data, and I decided what shipped. That came to 723 commits between 20 November and 4 December.
-
 ## Where it's going
 
 Panopticon runs on a single machine today. Next is a hosted version, so a student can sign up without installing anything. The database is ready for it: each job is stored once and scores are kept per user, so a new user adds a set of scores and shares the job data.
